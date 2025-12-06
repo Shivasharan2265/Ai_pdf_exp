@@ -1,0 +1,64 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build outputs
+/build
+/dist
+
+# Production files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*
+
+# Mac system files
+.DS_Store
+
+# Optional caches
+/.cache
+/.parcel-cache
+/coverage
+
+# React Native cache (if any)
+.expo/
+.expo-shared/
+
+# Storybook build
+/storybook-static
+
+# Temporary files
+*.tmp
+*.temp
+
+# Output for testing
+/coverage
+
+# ESLint cache
+.eslintcache
+
+# Yarn cache folder
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Local build overrides
+.env.*.local
